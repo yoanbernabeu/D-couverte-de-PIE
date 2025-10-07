@@ -1,0 +1,19 @@
+{
+    "name": "demo/pie-interactive",
+    "description": "Démo interactive de PIE avec détection automatique des extensions manquantes",
+    "type": "project",
+    "require": {
+        "php": "^8.4",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-redis": "*",
+        "ext-xdebug": "*"
+    },
+    "require-dev": {},
+    "autoload": {
+        "psr-4": {
+            "Demo\\": "src/"
+        }
+    }
+}
+
