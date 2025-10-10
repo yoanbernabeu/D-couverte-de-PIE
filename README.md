@@ -2,7 +2,7 @@
 
 > Démo comparative des trois approches d'installation d'extensions PHP dans Docker
 
-📺 **Ce repository accompagne une vidéo YouTube (à venir)** de la chaîne [YoanDev](https://www.youtube.com/@yoandevco)
+📺 **Ce repository accompagne une vidéo YouTube (à venir)** de la chaîne [YoanDev](https://www.youtube.com/@yoandevco) : [Installer vos extensions PHP HYPER SIMPLEMENT avec PIE](https://youtu.be/-qH4YLFlj6M)
 
 ---
 
@@ -126,10 +126,10 @@ pie install xdebug/xdebug:^3.3     # Gestion des versions
 Les extensions peuvent être déclarées comme des dépendances dans vos projets, facilitant leur gestion via l'écosystème Composer.
 
 #### 3. **Installation simplifiée**
-Une seule commande pour installer des extensions, sans gérer manuellement les dépendances :
+Une seule commande pour installer des extensions :
 
 ```bash
-pie install ext-redis ext-xdebug ext-pdo_pgsql
+pie install xdebug/xdebug
 ```
 
 #### 4. **Gestion moderne des versions**
@@ -147,7 +147,7 @@ Développé par la **PHP Foundation** en collaboration avec les mainteneurs d'ex
 
 ### 📦 Extensions disponibles
 
-Toutes les extensions disponibles peuvent être trouvées sur [Packagist.org](https://packagist.org/) avec le préfixe `ext-*`.
+Toutes les extensions disponibles peuvent être trouvées sur [Packagist.org/extensions](https://packagist.org/extensions).
 
 ---
 
@@ -162,7 +162,7 @@ Toutes les extensions disponibles peuvent être trouvées sur [Packagist.org](ht
 | **Syntaxe** | - | `pecl install xdebug` | `install-php-extensions xdebug` | `pie install xdebug/xdebug` |
 | **Format** | - | Nom simple | Nom simple | `vendor/package` (Composer) |
 | **Source** | - | pecl.php.net | PECL | Packagist |
-| **Gestion dépendances** | - | Manuel | Automatique | Automatique |
+| **Gestion dépendances** | - | Manuel | Automatique | ? |
 | **Gestion versions** | - | Limitée | Limitée | Avancée (semantic versioning) |
 | **Support officiel** | PHP | PECL | Communauté | **PHP Foundation** |
 | **Intégration** | - | Séparée | Docker | Packagist/Composer |
